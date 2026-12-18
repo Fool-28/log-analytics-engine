@@ -1,0 +1,4 @@
+build/
+bench-work/
+*.log
+!sample.log

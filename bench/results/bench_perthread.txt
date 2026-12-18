@@ -1,0 +1,28 @@
+
+logs_1M.log
+mode          threads       lines       MiB   total_s    scan_s   merge_s    stats_s  Mlines/s  speedup
+per-thread          1     1000000      41.2     0.100     0.086     0.000      0.014     10.00    1.00x
+per-thread          2     1000000      41.2     0.051     0.042     0.000      0.009     19.65    1.97x
+per-thread          4     1000000      41.2     0.031     0.021     0.000      0.010     31.97    3.20x
+per-thread          8     1000000      41.2     0.046     0.033     0.000      0.012     21.71    2.17x
+
+logs_10M.log
+mode          threads       lines       MiB   total_s    scan_s   merge_s    stats_s  Mlines/s  speedup
+per-thread          1    10000000     412.2     1.016     0.853     0.000      0.163      9.84    1.00x
+per-thread          2    10000000     412.2     0.501     0.424     0.000      0.077     19.96    2.03x
+per-thread          4    10000000     412.2     0.266     0.219     0.000      0.047     37.64    3.82x
+per-thread          8    10000000     412.2     0.282     0.227     0.000      0.055     35.44    3.60x
+
+logs_10M_500svc.log
+mode          threads       lines       MiB   total_s    scan_s   merge_s    stats_s  Mlines/s  speedup
+per-thread          1    10000000     427.7     1.187     1.038     0.000      0.148      8.43    1.00x
+per-thread          2    10000000     427.7     0.685     0.591     0.010      0.083     14.60    1.73x
+per-thread          4    10000000     427.7     0.342     0.286     0.013      0.042     29.26    3.47x
+per-thread          8    10000000     427.7     0.379     0.286     0.035      0.058     26.40    3.13x
+
+logs_50M.log
+mode          threads       lines       MiB   total_s    scan_s   merge_s    stats_s  Mlines/s  speedup
+per-thread          1    50000000    2061.0    13.246    12.226     0.000      1.020      3.77    1.00x
+per-thread          2    50000000    2061.0     3.056     2.364     0.000      0.692     16.36    4.33x
+per-thread          4    50000000    2061.0     1.847     1.464     0.000      0.383     27.07    7.17x
+per-thread          8    50000000    2061.0     1.435     1.099     0.001      0.336     34.84    9.23x

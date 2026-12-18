@@ -1,0 +1,7 @@
+
+logs_50M.log
+mode          threads       lines       MiB   total_s    scan_s   merge_s    stats_s  Mlines/s  speedup
+per-thread          1    50000000    2061.0     5.197     4.396     0.000      0.800      9.62    1.00x
+per-thread          2    50000000    2061.0     2.661     2.215     0.000      0.446     18.79    1.95x
+per-thread          4    50000000    2061.0     1.327     1.092     0.000      0.234     37.69    3.92x
+per-thread          8    50000000    2061.0     1.432     1.085     0.000      0.347     34.91    3.63x
