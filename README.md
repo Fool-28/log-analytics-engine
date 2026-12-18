@@ -146,14 +146,4 @@ tools/      loggen — synthetic log generator
 bench/      benchmark harness + saved results
 tests/      unit & integration tests (1623 checks)
 scripts/    run_benchmarks.sh
-docs/
-├── DETAILS.md         design notes, bottlenecks, methodology
-└── INTERVIEW_PREP.md  interview Q&A for resume defense
 ```
-
-## Further reading
-
-- [docs/DETAILS.md](docs/DETAILS.md) — full design rationale, benchmark
-  methodology, and analysis of every bottleneck found and fixed
-- [docs/INTERVIEW_PREP.md](docs/INTERVIEW_PREP.md) — answers to the deep-dive
-  questions interviewers ask about this project
